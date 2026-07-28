@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body{
+    background-color:azure;
+    font-family:l;
+    text-align: center;
+    display:flex;
+}
+.card{
+    width:350px;
+    background-color:azure;
+    border-color:2px solid grey;
+    border-radius:10px;
+    padding:20px;
+    margin:30px;
+}
+.avatar {
+    width: 150px;
+    height: 150px;
+    border: 5px solid turquoise;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.name {
+    color: blue;
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.job{
+    color: grey;
+    font-size: 1.1rem;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+.info {
+  width: 90%;
+  margin: 0 auto 30px;
+}
+.infor p{
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgb(230, 229, 229) ;
+    font-size: 1em;
+}
+.skills {
+    margin: 30px;
+}
+.skill {
+    display: inline-block;
+    border: 2px solid aqua;
+    color: aqua;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 1rem;
+}
+.button {
+    margin-top: 20px;
+}
+.b {
+    display: inline-block;
+    border: 2px solid cornflowerblue;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px;
+    width: 100px;
+}
+.follow {
+    background-color: blue;
+    color: aliceblue;
+}
+.message {
+    background-color: aliceblue;
+    color: blue;
+}
